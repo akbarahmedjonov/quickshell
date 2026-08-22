@@ -17,7 +17,7 @@ PanelWindow {
 
     Poller {
         id: clock
-        command: "date +%H:%M"
+        command: "date +%H:%M:%S"
         interval: 1000
     }
 
@@ -48,7 +48,7 @@ PanelWindow {
         spacing: 8
 
         Pill {
-            icon: "time:"
+            icon: "󰥔"
             label: clock.value
             iconColor: "#8ec07c"
         }

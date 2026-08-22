@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "quickshell": {
+      "source": "LeonardoMor/dotfiles",
+      "sourceType": "github",
+      "skillPath": "home/dot_config/opencode/skills/quickshell/SKILL.md",
+      "computedHash": "de7e51768898a7c3537e0e7ceebc832732304dfc49f16d6a167cbeb2606be8f1"
+    }
+  }
+}

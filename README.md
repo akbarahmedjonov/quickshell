@@ -2,7 +2,7 @@
 
 A minimal [Hyprland](https://hyprland.org) status bar built with [Quickshell](https://quickshell.outfoxxed.me), styled after the **Gruvbox** palette.
 
-![preview](#./assets/preview.png)
+![preview](assets/preview.jpg)
 
 ## Features
 
